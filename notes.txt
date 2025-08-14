@@ -1,0 +1,3 @@
+* git status // for cheching status , if git is there or not
+* git init  // for creating git
+* git add .  // add 'all' unwrapped files to git
